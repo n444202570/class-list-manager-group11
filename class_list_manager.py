@@ -12,12 +12,14 @@ def count_names(names):
     for name in names:
         count += 1
     return count
-
+# Written by: Reema Alsaleh (Task 2)
+def search_name(names, name):
+    return name in names
 
 def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
     print("Number of names:", count_names(names))
-
+    print("Search for Lama:", search_name(names, "Lama"))
 
 main()
