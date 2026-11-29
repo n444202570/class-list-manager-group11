@@ -15,12 +15,6 @@ def count_names(names):
 # Written by: Reema Alsaleh (Task 2)
 def search_name(names, name):
     return name in names
-
-def main():
-    print("Welcome to the Class List Manager!")
-    print("Class list:", names)
-    print("Number of names:", count_names(names))
-    print("Search for Lama:", search_name(names, "Lama"))
 # Written by: Jory Alqahtani (Task 8)
 def remove_duplicates(names):
     unique_names = []  
@@ -28,4 +22,12 @@ def remove_duplicates(names):
         if name not in unique_names: 
             unique_names.append(name)
     return unique_names
+
+def main():
+    print("Welcome to the Class List Manager!")
+    print("Class list:", names)
+    print("Number of names:", count_names(names))
+    print("Search for Lama:", search_name(names, "Lama"))
+    print("Names without duplicates:", remove_duplicates(names))
+
 main()
