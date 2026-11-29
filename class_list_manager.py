@@ -21,5 +21,11 @@ def main():
     print("Class list:", names)
     print("Number of names:", count_names(names))
     print("Search for Lama:", search_name(names, "Lama"))
-
+# Written by: Jory Alqahtani (Task 8)
+def remove_duplicates(names):
+    unique_names = []  
+    for name in names:  
+        if name not in unique_names: 
+            unique_names.append(name)
+    return unique_names
 main()
