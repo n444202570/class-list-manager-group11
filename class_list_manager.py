@@ -12,9 +12,11 @@ def count_names(names):
     for name in names:
         count += 1
     return count
+    
 # Written by: Reema Alsaleh (Task 2)
 def search_name(names, name):
     return name in names
+    
 # Written by: Jory Alqahtani (Task 8)
 def remove_duplicates(names):
     unique_names = []  
