@@ -17,7 +17,7 @@ def count_names(names):
 def search_name(names, name):
     return name in names
 
-# Written by: Jana (task 5)
+# Written by: Jana Alzkeri (task 5)
 def names_starting_with(names, letter):
     result = []
     for name in names:
