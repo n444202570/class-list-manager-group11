@@ -16,6 +16,14 @@ def count_names(names):
 # Written by: Reema Alsaleh (Task 2)
 def search_name(names, name):
     return name in names
+
+# Written by: Jana (task 5)
+def names_starting_with(names, letter):
+    result = []
+    for name in names:
+        if name.startswith(letter):
+            result.append(name)
+    return result
     
 # Written by: Jory Alqahtani (Task 8)
 def remove_duplicates(names):
@@ -31,5 +39,6 @@ def main():
     print("Number of names:", count_names(names))
     print("Search for Lama:", search_name(names, "Lama"))
     print("Names without duplicates:", remove_duplicates(names))
+    print("Names starting with L:", names_starting_with(names, "L"))
 
 main()
